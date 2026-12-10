@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Data Siswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Website Data Siswa</h1>
+        <p>Sistem Informasi Data Siswa</p>
+    </header>
+
+    <nav>
+        <button onclick="showPage('dashboard')">Dashboard</button>
+        <button onclick="showPage('data')">Data Siswa</button>
+        <button onclick="showPage('form')">Tambah Siswa</button>
+    </nav>
+
+    <main>
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="page">
+            <h2>Dashboard</h2>
+            <p>Selamat datang di Website Data Siswa.</p>
+
+            <div class="card">
+                <h3>Total Siswa</h3>
+                <h1 id="totalSiswa">0</h1>
+            </div>
+        </section>
+
+        <!-- Data Siswa -->
+        <section id="data" class="page" style="display:none;">
+            <h2>Data Siswa</h2>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Cari nama siswa..."
+                onkeyup="tampilkanData()"
+            >
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Siswa</th>
+                        <th>NIM</th>
+                        <th>Kelas</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelSiswa"></tbody>
+            </table>
+        </section>
+
+        <!-- Form Tambah Siswa -->
+        <section id="form" class="page" style="display:none;">
+            <h2>Form Tambah Siswa</h2>
+
+            <form id="formSiswa">
+                <label for="nama">Nama Siswa</label>
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama siswa"
+                    required
+                >
+
+                <label for="nim">NIM</label>
+                <input
+                    type="text"
+                    id="nim"
+                    placeholder="Masukkan NIM"
+                    required
+                >
+
+                <label for="kelas">Kelas</label>
+                <input
+                    type="text"
+                    id="kelas"
+                    placeholder="Masukkan kelas"
+                    required
+                >
+
+                <button type="submit">Simpan Data</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Website Data Siswa</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
